@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Space+Mono:wght@400;700&family=Libre+Baskerville:wght@400;700&display=swap');
+@import "tailwindcss";
+
+@theme inline {
+  /* Colors */
+  --color-kiln-cream: #f5edd8;
+  --color-kiln-parchment: #ede0c0;
+  --color-kiln-dark: #2a2318;
+  --color-kiln-teal: #2a7a6a;
+  --color-kiln-red: #c4622d;
+  --color-kiln-blue: #2a4fa8;
+  --color-kiln-gold: #d4a017;
+  --color-kiln-sage: #3a7d44;
+
+  /* Fonts */
+  --font-display: 'Black Han Sans', sans-serif;
+  --font-body: 'Libre Baskerville', serif;
+  --font-mono: 'Space Mono', monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #f5edd8;
+  color: #2a2318;
+  font-family: 'Libre Baskerville', serif;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #f5edd8;
+}
+::-webkit-scrollbar-thumb {
+  background: #2a2318;
+  border-radius: 0;
+}
+
+.font-display {
+  font-family: 'Black Han Sans', sans-serif;
+}
+.font-body {
+  font-family: 'Libre Baskerville', serif;
+}
